@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="navy">#1A2A5E</color>
+    <color name="gold">#C9A84C</color>
+    <color name="white">#FFFFFF</color>
+    <color name="light_gray">#F0F0F0</color>
+    <color name="text_hint">#AAAAAA</color>
+    <color name="light_blue_bg">#D6E4F0</color>
+    <color name="pending_yellow">#FFC107</color>
+    <color name="accepted_green">#4CAF50</color>
+    <color name="rejected_red">#F44336</color>
+</resources>
